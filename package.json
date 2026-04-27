@@ -1,0 +1,32 @@
+{
+  "name": "tiktok-xgnarly-decoded",
+  "version": "0.1.0",
+  "description": "How TikTok's X-Gnarly request parameter is encoded — full reverse-engineering of the 5.1.3-ZTCA payload, with a working pure-JavaScript reference implementation.",
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "test": "node --test test/"
+  },
+  "keywords": [
+    "tiktok",
+    "x-gnarly",
+    "xgnarly",
+    "webmssdk",
+    "secsdk",
+    "ztca",
+    "reverse-engineering",
+    "chacha",
+    "chacha20",
+    "tiktok-signing",
+    "tiktok-api",
+    "x-bogus",
+    "x-argus",
+    "x-ladon",
+    "x-khronos",
+    "x-gorgon",
+    "msToken"
+  ],
+  "engines": {
+    "node": ">=18"
+  }
+}
